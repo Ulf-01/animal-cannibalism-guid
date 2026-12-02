@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>พฤติกรรมกินกันเองในอาณาจักรสัตว์ | Natural vs. Anomalous Cannibalism</title>
+  <meta name="description" content="เว็บไซต์เชิงวิทยาศาสตร์อธิบายพฤติกรรมกินกันเองของสัตว์ (Animal Cannibalism) ทั้งกลุ่มที่กินกันเองตามธรรมชาติและกลุ่มที่เกิดความผิดแปลกจนกินกันเอง" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@300;400;500;600;700&family=Noto+Serif+Thai:wght@500;700&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark" aria-hidden="true">◈</span>
+        <span>อาณาจักรสัตว์: กินกันเอง</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="เปิดเมนู">เมนู ☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#mechanisms">กลไกชีววิทยา</a></li>
+        <li><a href="#encyclopedia">คลังสัตว์ 2 กลุ่ม</a></li>
+        <li><a href="#simulator">จำลองความผิดแปลก</a></li>
+        <li><a href="#comparison">เปรียบเทียบ</a></li>
+        <li><a href="#quiz">แบบทดสอบ</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="eyebrow">ETHOLOGY & ECOLOGY ARCHIVE</div>
+          <h1 class="hero-title">
+            พฤติกรรมกินกันเองของสัตว์:<br />
+            <span class="highlight-natural">กลไกธรรมชาติ</span> กับ
+            <span class="highlight-anomaly">ความผิดแปลกวิกฤต</span>
+          </h1>
+          <p class="hero-lead">
+            การกินสัตว์สปีชีส์เดียวกัน (<strong>Intraspecific Predation / Cannibalism</strong>)
+            ไม่ได้เกิดขึ้นเพราะความดุร้ายเสมอไป ในธรรมชาติมีทั้งสัตว์ที่วิวัฒนาการให้กินกันเองเป็นวงจรชีวิตปกติ
+            และสัตว์รักสงบที่เปลี่ยนพฤติกรรมอย่างฉับพลันเมื่อเผชิญความเครียด สารอาหารขาดแคลน หรือระบบนิเวศบิดเบี้ยว
+          </p>
+          <div class="hero-actions">
+            <a href="#encyclopedia" class="btn btn-natural" id="jumpNatural">สำรวจสัตว์กินกันเองตามธรรมชาติ</a>
+            <a href="#simulator" class="btn btn-anomaly">จำลองภาวะผิดแปลกในสัตว์ปกติ</a>
+            <a href="#comparison" class="btn btn-outline">ดูตารางเปรียบเทียบ</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-item">
+              <strong>1,500+</strong>
+              <span>สปีชีส์ที่มีบันทึกการกินกันเอง</span>
+            </div>
+            <div class="stat-item">
+              <strong>2 กลไกหลัก</strong>
+              <span>วิวัฒนาการปกติ vs ความเครียดผิดปกติ</span>
+            </div>
+            <div class="stat-item">
+              <strong>12 กรณีศึกษา</strong>
+              <span>เจาะลึกทางชีววิทยาและนิเวศวิทยา</span>
+            </div>
+          </div>
+        </div>
+
+        <figure class="specimen-frame">
+          <img src="assets/hero-natural.svg" alt="แผนภาพแสดงสเปกตรัมพฤติกรรมกินกันเองตามธรรมชาติและความผิดแปลก" />
+          <figcaption class="specimen-caption">
+            <span>FIG 01. ADAPTIVE VS. PATHOLOGICAL</span>
+            <span>ANIMALIA ARCHIVE</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Section 1: Mechanisms -->
+    <section id="mechanisms">
+      <div class="container">
+        <div class="section-header">
+          <div class="eyebrow">01 / BIOLOGICAL TAXONOMY</div>
+          <h2>5 รูปแบบหลักของการกินกันเองในทางชีววิทยา</h2>
+          <p>
+            นักพฤติกรรมสัตว์ (Ethologists) จำแนกการกินกันเองตามความสัมพันธ์และแรงขับเคลื่อนทางชีววิทยา
+            เพื่อให้เข้าใจว่าเมื่อใดพฤติกรรมนี้เป็น “คำสั่งของยีน” และเมื่อใดเป็น “สัญญาณอันตราย”
+          </p>
+        </div>
+
+        <div class="mechanism-grid">
+          <article class="mechanism-card">
+            <span class="mechanism-tag tag-natural">ธรรมชาติ · การสืบพันธุ์</span>
+            <h3>Sexual Cannibalism</h3>
+            <p>ตัวเมียกินตัวผู้ระหว่างหรือหลังการผสมพันธุ์ เพื่อเปลี่ยนร่างกายคู่ครองเป็นโปรตีนบำรุงไข่และเพิ่มจำนวนลูกที่รอดชีวิต</p>
+            <div class="mechanism-example">ตัวอย่างเด่น: ตั๊กแตนตำข้าว, แมงมุมแม่ม่ายดำ</div>
+          </article>
+
+          <article class="mechanism-card">
+            <span class="mechanism-tag tag-natural">ธรรมชาติ · ในครรภ์</span>
+            <h3>Intrauterine (Adelphophagy)</h3>
+            <p>ตัวอ่อนที่เจริญเติบโตเร็วกว่ากินพี่น้องหรือไข่ที่ยังไม่ฟักตั้งแต่อยู่ในท้องแม่ เพื่อให้ตัวที่คลอดออกมาแข็งแรงพร้อมล่าทันที</p>
+            <div class="mechanism-example">ตัวอย่างเด่น: ฉลามเสือทราย (Sand Tiger Shark)</div>
+          </article>
+
+          <article class="mechanism-card">
+            <span class="mechanism-tag tag-natural">ธรรมชาติ · ปรับสัณฐาน</span>
+            <h3>Polyphenic &amp; Matriphagy</h3>
+            <p>ลูกเปลี่ยนรูปร่างเป็นสายกินเนื้อเมื่อแหล่งน้ำใกล้แห้ง หรือลูกแมงมุมกินร่างแม่ที่ยอมสละชีวิตเป็นอาหารมื้อแรก</p>
+            <div class="mechanism-example">ตัวอย่างเด่น: คางคกสเปดฟุต, แมงมุม Stegodyphus</div>
+          </article>
+
+          <article class="mechanism-card">
+            <span class="mechanism-tag tag-both">พบได้ทั้งสองกลุ่ม</span>
+            <h3>Filial Cannibalism</h3>
+            <p>พ่อแม่กินลูกตัวเอง ในธรรมชาติบางชนิดทำเพื่อคัดเลือกลูกที่แข็งแรง แต่ในสัตว์เลี้ยงลูกด้วยนมมักเกิดจากความเครียดจัดหรือขาดสารอาหาร</p>
+            <div class="mechanism-example">ตัวอย่างเด่น: ปลาหลายชนิด (ธรรมชาติ), หนูแฮมสเตอร์ (ผิดปกติ)</div>
+          </article>
+
+          <article class="mechanism-card">
+            <span class="mechanism-tag tag-anomaly">ความผิดแปลก · ความเครียด</span>
+            <h3>Stress &amp; Nutritional Shift</h3>
+            <p>สัตว์กินพืชหรือสัตว์สังคมปกติหันมากินพวกเดียวกันเมื่อถูกกักขังแออัด ขาดโปรตีน/เกลือแร่/วิตามิน หรือระบบประสาทถูกรบกวน</p>
+            <div class="mechanism-example">ตัวอย่างเด่น: ไก่ฟาร์ม, หมู, ตั๊กแตนอพยพ, ผึ้งงาน</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Interactive Species Encyclopedia -->
+    <section id="encyclopedia">
+      <div class="container">
+        <div class="section-header">
+          <div class="eyebrow">02 / SPECIES CASE STUDIES</div>
+          <h2>คลังกรณีศึกษา: กลุ่มธรรมชาติ vs. กลุ่มเกิดความผิดแปลก</h2>
+          <p>
+            เลือกดูสัตว์แต่ละกลุ่มหรือค้นหาตามสาเหตุ คลิกที่การ์ดแต่ละใบเพื่ออ่านกลไกเชิงลึกทางสรีรวิทยาและพฤติกรรมปกติเทียบกับภาวะที่เปลี่ยนแปลงไป
+          </p>
+        </div>
+
+        <div class="dual-banner">
+          <div class="pillar-box natural">
+            <h3>🟢 กลุ่มที่ 1: กินกันเองเป็นธรรมชาติ (Adaptive)</h3>
+            <p>
+              ถูกคัดสรรโดยวิวัฒนาการหลายล้านปี เกิดขึ้นเป็นส่วนหนึ่งของวงจรชีวิต การเพิ่มโอกาสสืบพันธุ์ และการถ่ายทอดพลังงานให้รุ่นถัดไป แม้ในสภาพแวดล้อมอุดมสมบูรณ์ก็อาจเกิดขึ้นได้
+            </p>
+          </div>
+          <div class="pillar-box anomaly">
+            <h3>🔴 กลุ่มที่ 2: ปกติไม่กินกันเอง แต่เกิดความผิดแปลก (Anomalous)</h3>
+            <p>
+              โดยพื้นฐานเป็นสัตว์กินพืช สัตว์สังคม หรือแม่ที่ดูแลลูกอย่างดี แต่เมื่อระบบนิเวศแปรปรวน ถูกขังแออัด ขาดกรดอะมิโน/วิตามิน หรือฮอร์โมนความเครียดพุ่งสูง จะเกิดพฤติกรรมกินกันเองขึ้น
+            </p>
+          </div>
+        </div>
+
+        <div class="controls-bar">
+          <div class="filter-pills" role="group" aria-label="ตัวกรองประเภทสัตว์">
+            <button class="filter-btn active" data-filter="all">ทั้งหมด (12)</button>
+            <button class="filter-btn" data-filter="natural">กินกันเองตามธรรมชาติ (6)</button>
+            <button class="filter-btn" data-filter="anomaly">ความผิดแปลกในสัตว์ปกติ (6)</button>
+          </div>
+
+          <div class="search-wrap">
+            <select id="triggerFilter" class="trigger-select" aria-label="กรองตามกลไก">
+              <option value="all">ทุกกลไก / สาเหตุ</option>
+              <option value="reproduction">การสืบพันธุ์และส่งต่อยีน</option>
+              <option value="survival">กลยุทธ์เอาตัวรอดในธรรมชาติ</option>
+              <option value="crowding">ความแออัดและความเครียด</option>
+              <option value="nutrition">ภาวะขาดสารอาหาร / วิตามิน</option>
+              <option value="social">ความแปรปรวนทางสังคม / โรค</option>
+            </select>
+            <input type="search" id="searchInput" class="search-input" placeholder="ค้นหาชื่อสัตว์..." aria-label="ค้นหาชื่อสัตว์" />
+          </div>
+        </div>
+
+        <div class="species-grid" id="speciesGrid">
+          <!-- Rendered by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Anomaly Deep Dive & Interactive Simulator -->
+    <section id="simulator">
+      <div class="container">
+        <div class="section-header">
+          <div class="eyebrow">03 / ANOMALOUS TRIGGER LAB</div>
+          <h2>เจาะลึกความผิดแปลก: เมื่อใดสัตว์ที่ไม่กินกันเองจึงเปลี่ยนไป?</h2>
+          <p>
+            ลองปรับปัจจัยแวดล้อมและโภชนาการด้านล่าง เพื่อสังเกตว่าจุดเปลี่ยนทางชีววิทยา (Tipping Point)
+            ผลักดันให้สัตว์ปกติเกิดพฤติกรรมก้าวร้าวและกินพวกเดียวกันได้อย่างไร
+          </p>
+        </div>
+
+        <div class="simulator-layout">
+          <div class="anomaly-visual-card">
+            <img src="assets/anomaly-stress.svg" alt="กราฟแสดงจุดเปลี่ยนความเครียดที่นำไปสู่พฤติกรรมกินกันเองในสัตว์ปกติ" />
+            <div class="anomaly-causes-list">
+              <div class="cause-item">
+                <span class="cause-dot"></span>
+                <div><strong>1. ความหนาแน่นเกินขีดจำกัด (Overcrowding):</strong> พื้นที่แคบทำให้หนีความขัดแย้งไม่ได้ สัญชาตญาณป้องกันอาณาเขตกลายเป็นความก้าวร้าวเรื้อรัง</div>
+              </div>
+              <div class="cause-item">
+                <span class="cause-dot"></span>
+                <div><strong>2. ภาวะขาดกรดอะมิโน เกลือแร่ และวิตามิน:</strong> เช่น ขาดโซเดียมในตั๊กแตน ขาดเมไทโอนีนในไก่ หรือขาดวิตามิน B3 (Niacin) ในหนูแฮมสเตอร์ยุโรป</div>
+              </div>
+              <div class="cause-item">
+                <span class="cause-dot"></span>
+                <div><strong>3. การรบกวนรังและฮอร์โมนความเครียด:</strong> กลิ่นแปลกปลอมติดตัวลูกอ่อนหรือเสียงดังรบกวน ทำให้แม่สัตว์เข้าใจผิดว่าลูกไม่ใช่ของตนหรือประเมินว่าเลี้ยงไม่รอด</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="simulator-panel">
+            <div class="sim-header">
+              <h3>ห้องจำลองปัจจัยกระตุ้นพฤติกรรม</h3>
+              <button class="filter-btn" id="resetSimBtn">รีเซ็ตสู่ภาวะสมดุล</button>
+            </div>
+
+            <div class="sim-species-tabs" id="simSpeciesTabs">
+              <button class="sim-tab active" data-species="hamster">🐹 หนูแฮมสเตอร์</button>
+              <button class="sim-tab" data-species="chicken">🐔 ไก่ในฟาร์ม</button>
+              <button class="sim-tab" data-species="locust">🦗 ตั๊กแตนอพยพ</button>
+              <button class="sim-tab" data-species="bee">🐝 ผึ้งงาน</button>
+            </div>
+
+            <div class="slider-group">
+              <div class="slider-row">
+                <label for="sliderCrowding">ความหนาแน่นประชากร / พื้นที่แออัด <span id="valCrowding">15%</span></label>
+                <input type="range" id="sliderCrowding" min="0" max="100" value="15" />
+              </div>
+              <div class="slider-row">
+                <label for="sliderNutrition">ภาวะขาดโปรตีน / แร่ธาตุ / วิตามิน <span id="valNutrition">10%</span></label>
+                <input type="range" id="sliderNutrition" min="0" max="100" value="10" />
+              </div>
+              <div class="slider-row">
+                <label for="sliderStress">สิ่งรบกวน (แสงจ้า / เสียง / กลิ่นแปลกปลอม) <span id="valStress">15%</span></label>
+                <input type="range" id="sliderStress" min="0" max="100" value="15" />
+              </div>
+              <div class="slider-row">
+                <label for="sliderIllness">อัตราบาดเจ็บ / เลือดออก / การติดเชื้อในกลุ่ม <span id="valIllness">5%</span></label>
+                <input type="range" id="sliderIllness" min="0" max="100" value="5" />
+              </div>
+            </div>
+
+            <div class="sim-output" id="simOutput">
+              <div class="risk-meter-header">
+                <span>ดัชนีความเสี่ยงพฤติกรรมผิดปกติ</span>
+                <span class="risk-badge" id="riskBadge">ต่ำ · สมดุลปกติ</span>
+              </div>
+              <div class="risk-bar-track">
+                <div class="risk-bar-fill" id="riskBarFill"></div>
+              </div>
+              <div class="sim-diagnosis">
+                <h4 id="simTitle">สภาวะปกติ: ไม่แสดงพฤติกรรมกินกันเอง</h4>
+                <p id="simDesc"></p>
+                <div class="sim-prevention" id="simPrevention"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Comparison Table -->
+    <section id="comparison">
+      <div class="container">
+        <div class="section-header">
+          <div class="eyebrow">04 / COMPARATIVE MATRIX</div>
+          <h2>ตารางเปรียบเทียบความแตกต่างเชิงวิทยาศาสตร์</h2>
+          <p>สรุปข้อแตกต่างที่ชัดเจนระหว่างพฤติกรรมกินกันเองตามธรรมชาติ กับพฤติกรรมกินกันเองที่เกิดจากความผิดแปลก</p>
+        </div>
+
+        <div class="table-wrap">
+          <table class="compare-table">
+            <thead>
+              <tr>
+                <th>มิติเปรียบเทียบ</th>
+                <th class="col-natural">กลุ่มกินกันเองเป็นธรรมชาติ</th>
+                <th class="col-anomaly">กลุ่มปกติที่เกิดความผิดแปลก</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>หน้าที่ทางชีววิทยา</td>
+                <td>เป็นกลยุทธ์ที่เพิ่มความสำเร็จในการสืบพันธุ์ (Fitness) หรือการคัดเลือกตัวอ่อนที่แข็งแรงที่สุด</td>
+                <td>มักเป็นภาวะล้มเหลวของสมดุล (Maladaptive) หรือกลไกรีไซเคิลฉุกเฉินเพื่อไม่ให้ทั้งฝูงสูญพันธุ์</td>
+              </tr>
+              <tr>
+                <td>ตัวกระตุ้นหลัก</td>
+                <td>ฮอร์โมนสืบพันธุ์ วงจรชีวิต พันธุกรรม และโอกาสตามฤดูกาล</td>
+                <td>ความแออัด การขาดกรดอะมิโน/วิตามิน/เกลือแร่ ความเครียดเฉียบพลัน หรือการติดเชื้อ</td>
+              </tr>
+              <tr>
+                <td>สภาพแวดล้อมปกติ</td>
+                <td>เกิดขึ้นได้แม้ในธรรมชาติที่สมบูรณ์ ไม่จำเป็นต้องถูกรบกวนจากมนุษย์</td>
+                <td>มักพบในระบบปิด ฟาร์มเลี้ยงสัตว์ แหล่งอาหารขาดแคลนรุนแรง หรือระบบนิเวศเสียสมดุล</td>
+              </tr>
+              <tr>
+                <td>ผลกระทบต่อประชากร</td>
+                <td>ช่วยควบคุมความหนาแน่นและเสริมคุณภาพของทายาทรุ่นถัดไปอย่างยั่งยืน</td>
+                <td>ลดอัตราการรอดของประชากร เกิดบาดแผล โรคแทรกซ้อน และสร้างความเสียหายทางเศรษฐกิจ/นิเวศ</td>
+              </tr>
+              <tr>
+                <td>การป้องกันแก้ไข</td>
+                <td>ไม่จำเป็นต้องแก้ไขในธรรมชาติ เพราะเป็นสมดุลทางวิวัฒนาการของสายพันธุ์นั้นๆ</td>
+                <td>แก้ไขได้โดยลดความหนาแน่น เสริมโปรตีน/แร่ธาตุ ลดแสงเสียงรบกวน และแยกตัวป่วยออก</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Interactive Quiz -->
+    <section id="quiz">
+      <div class="container">
+        <div class="section-header" style="margin: 0 auto 40px; text-align: center;">
+          <div class="eyebrow" style="justify-content: center;">05 / KNOWLEDGE CHECK</div>
+          <h2>แบบทดสอบความเข้าใจ 5 ข้อ</h2>
+          <p>ทดสอบว่าคุณแยกแยะระหว่าง “วิวัฒนาการธรรมชาติ” กับ “ความผิดแปลกจากความเครียด” ได้แม่นยำแค่ไหน</p>
+        </div>
+
+        <div class="quiz-box" id="quizBox">
+          <div class="quiz-progress">
+            <span id="quizStep">คำถามที่ 1 / 5</span>
+            <span id="quizScoreText">คะแนน: 0</span>
+          </div>
+          <h3 class="quiz-question" id="quizQuestion">กำลังโหลดคำถาม...</h3>
+          <div class="quiz-options" id="quizOptions"></div>
+          <div class="quiz-feedback" id="quizFeedback"></div>
+          <div class="quiz-actions">
+            <button class="btn btn-natural" id="quizNextBtn" style="display: none;">ข้อถัดไป →</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>
+        <strong>อาณาจักรสัตว์: กินกันเอง (Animal Cannibalism Exhibition)</strong>
+        <p>สื่อการเรียนรู้เชิงวิทยาศาสตร์ว่าด้วยพฤติกรรมสัตว์ นิเวศวิทยา และสรีรวิทยาความเครียด</p>
+      </div>
+      <div>
+        <span>ข้อมูลอ้างอิงหลักทางพฤติกรรมวิทยา (Ethology) และชีววิทยาวิวัฒนาการ</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Case Study Modal -->
+  <div class="modal-backdrop" id="speciesModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-dialog">
+      <button class="modal-close" id="modalClose" aria-label="ปิดหน้าต่าง">✕</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

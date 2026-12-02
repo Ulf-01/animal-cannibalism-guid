@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" role="img" aria-label="แผนภาพแสดงจุดเปลี่ยนความเครียดที่ทำให้สัตว์ปกติกินกันเอง">
+  <defs>
+    <linearGradient id="curveGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38b27b" />
+      <stop offset="50%" stop-color="#dca243" />
+      <stop offset="100%" stop-color="#e05a47" />
+    </linearGradient>
+    <linearGradient id="areaGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38b27b" stop-opacity="0.16" />
+      <stop offset="50%" stop-color="#dca243" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#e05a47" stop-opacity="0.28" />
+    </linearGradient>
+  </defs>
+
+  <rect width="720" height="440" rx="14" fill="#101512" />
+
+  <!-- Subtle Horizontal Guidelines -->
+  <line x1="64" y1="90" x2="670" y2="90" stroke="#f3efe6" stroke-opacity="0.08" stroke-dasharray="4 4" />
+  <line x1="64" y1="180" x2="670" y2="180" stroke="#f3efe6" stroke-opacity="0.08" stroke-dasharray="4 4" />
+  <line x1="64" y1="270" x2="670" y2="270" stroke="#f3efe6" stroke-opacity="0.08" stroke-dasharray="4 4" />
+  <line x1="64" y1="360" x2="670" y2="360" stroke="#f3efe6" stroke-opacity="0.24" />
+  <line x1="64" y1="60" x2="64" y2="360" stroke="#f3efe6" stroke-opacity="0.24" />
+
+  <!-- Threshold Zone -->
+  <rect x="370" y="60" width="300" height="300" fill="#e05a47" fill-opacity="0.06" />
+  <line x1="370" y1="60" x2="370" y2="360" stroke="#dca243" stroke-width="1.6" stroke-dasharray="6 5" />
+
+  <!-- Behavioral Shift Curve -->
+  <path d="M 64 338 C 190 335, 290 318, 370 232 C 445 152, 535 102, 670 90 L 670 360 L 64 360 Z" fill="url(#areaGrad)" />
+  <path d="M 64 338 C 190 335, 290 318, 370 232 C 445 152, 535 102, 670 90" fill="none" stroke="url(#curveGrad)" stroke-width="4" stroke-linecap="round" />
+
+  <!-- Key Milestones on Curve -->
+  <circle cx="150" cy="332" r="7" fill="#38b27b" stroke="#101512" stroke-width="2" />
+  <circle cx="370" cy="232" r="8" fill="#dca243" stroke="#101512" stroke-width="2" />
+  <circle cx="570" cy="108" r="8" fill="#e05a47" stroke="#101512" stroke-width="2" />
+
+  <!-- Labels -->
+  <text x="64" y="38" fill="#dca243" font-family="monospace" font-size="12" letter-spacing="1.5">BEHAVIORAL TIPPING POINT MODEL</text>
+  <text x="150" y="310" text-anchor="middle" fill="#8ee5bc" font-family="sans-serif" font-size="13" font-weight="bold">ภาวะสมดุลปกติ</text>
+  <text x="150" y="325" text-anchor="middle" fill="#7c8a81" font-family="sans-serif" font-size="11">(ไม่กินพวกเดียวกัน)</text>
+
+  <text x="370" y="205" text-anchor="middle" fill="#f3c87c" font-family="sans-serif" font-size="13" font-weight="bold">จุดวิกฤต (Tipping Point)</text>
+  <text x="370" y="220" text-anchor="middle" fill="#b5bfb8" font-family="sans-serif" font-size="11">Cortisol พุ่ง / ขาดกรดอะมิโน</text>
+
+  <text x="565" y="84" text-anchor="middle" fill="#ff9c8e" font-family="sans-serif" font-size="13" font-weight="bold">พฤติกรรมกินกันเองผิดปกติ</text>
+
+  <!-- Axis Labels -->
+  <text x="367" y="405" text-anchor="middle" fill="#b5bfb8" font-family="sans-serif" font-size="13">ระดับความกดดันสะสม (ความแออัด + ขาดสารอาหาร + ความเครียด) →</text>
+  <text x="28" y="210" text-anchor="middle" transform="rotate(-90 28 210)" fill="#b5bfb8" font-family="sans-serif" font-size="13">ความเสี่ยงความก้าวร้าว</text>
+</svg>
